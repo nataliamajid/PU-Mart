@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PU Mart - Sell an Item</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="updateCartCount()">
+
+  <!-- Navigation bar -->
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">PU<span>Mart</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sell.html" class="active">Sell</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link">🛒 Cart (<span id="cartCount">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page heading -->
+  <section class="page-banner">
+    <h1>Sell an Item</h1>
+    <p>Fill in the form below to list your item for other students.</p>
+  </section>
+
+  <section class="container">
+    <div class="form-box">
+
+      <!-- Success message (hidden until the form is submitted) -->
+      <div id="successMessage" class="success-message">
+        ✅ Your item has been listed successfully!
+        <a href="products.html">View it in Products</a>
+      </div>
+
+      <form id="sellForm" onsubmit="submitListing(event)">
+
+        <label for="itemName">Product Name</label>
+        <input type="text" id="itemName" placeholder="e.g. Data Structures Book" required>
+
+        <label for="itemCategory">Category</label>
+        <select id="itemCategory" required>
+          <option value="Books">Books</option>
+          <option value="Notes">Notes & Past Papers</option>
+          <option value="Laptops">Laptops</option>
+          <option value="Accessories">Accessories</option>
+          <option value="Power Banks">Power Banks</option>
+          <option value="Stationery">Lab & Stationery</option>
+        </select>
+
+        <label for="itemPrice">Price (Rs.)</label>
+        <input type="number" id="itemPrice" placeholder="e.g. 1500" min="1" required>
+
+        <label for="itemCondition">Condition</label>
+        <select id="itemCondition" required>
+          <option value="New">New</option>
+          <option value="Like New">Like New</option>
+          <option value="Good">Good</option>
+          <option value="Used">Used</option>
+        </select>
+
+        <label for="itemDescription">Description</label>
+        <textarea id="itemDescription" rows="4" placeholder="Write a short description of your item" required></textarea>
+
+        <label for="sellerName">Your Name</label>
+        <input type="text" id="sellerName" placeholder="Your full name" required>
+
+        <label for="sellerContact">Contact Information</label>
+        <input type="text" id="sellerContact" placeholder="Phone number or email" required>
+
+        <label for="itemImage">Product Image (optional, smaller than 300 KB)</label>
+        <input type="file" id="itemImage" accept="image/*">
+
+        <button type="submit" class="btn btn-purple">Submit Listing</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p class="footer-logo">PU<span>Mart</span></p>
+    <p>The campus marketplace for PUCIT students.</p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="products.html">Products</a> |
+      <a href="sell.html">Sell</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="cart.html">Cart</a>
+    </p>
+    <p>© 2026 PU Mart - Made for PUCIT students</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

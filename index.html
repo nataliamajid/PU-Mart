@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PU Mart - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadHomePage()">
+
+  <!-- Navigation bar -->
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">PU<span>Mart</span></a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sell.html">Sell</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link">🛒 Cart (<span id="cartCount">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <!---hero section !-->
+  <section class="hero">
+    <h1>Everything Students Need, All in One Place.</h1>
+    <p>PU Mart is the campus marketplace for PUCIT students. Buy and sell books, notes, laptops and more at student-friendly prices.</p>
+
+    <div class="search-box">
+      <input type="text" id="homeSearchInput" placeholder="Search for books, laptops, chargers...">
+      <button onclick="homeSearch()">Search</button>
+    </div>
+
+    <div class="hero-buttons">
+      <a href="products.html" class="btn btn-orange">Explore Products</a>
+      <a href="sell.html" class="btn btn-pink">Sell an Item</a>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="container">
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="category-grid">
+      <div class="category-card c1" onclick="goToCategory('Books')">
+        <img src="https://images.pexels.com/photos/6963779/pexels-photo-6963779.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Books">
+        <h3>Books</h3>
+      </div>
+      <div class="category-card c2" onclick="goToCategory('Notes')">
+        <img src="https://images.pexels.com/photos/8586182/pexels-photo-8586182.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Notes and Past Papers">
+        <h3>Notes & Past Papers</h3>
+      </div>
+      <div class="category-card c3" onclick="goToCategory('Laptops')">
+        <img src="https://images.pexels.com/photos/1229861/pexels-photo-1229861.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Laptops">
+        <h3>Laptops</h3>
+      </div>
+      <div class="category-card c4" onclick="goToCategory('Accessories')">
+        <img src="https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Accessories">
+        <h3>Accessories</h3>
+      </div>
+      <div class="category-card c5" onclick="goToCategory('Power Banks')">
+        <img src="https://images.pexels.com/photos/14706040/pexels-photo-14706040.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Power Banks">
+        <h3>Power Banks</h3>
+      </div>
+      <div class="category-card c6" onclick="goToCategory('Stationery')">
+        <img src="https://images.pexels.com/photos/36488453/pexels-photo-36488453.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Lab and Stationery">
+        <h3>Lab & Stationery</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="container">
+    <h2 class="section-title">Featured Products</h2>
+    <div class="product-grid" id="featuredBox"></div>
+  </section>
+
+  <!-- Recently listed -->
+  <section class="container">
+    <h2 class="section-title">Recently Listed</h2>
+    <div class="product-grid" id="recentBox"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p class="footer-logo">PU<span>Mart</span></p>
+    <p>The campus marketplace for PUCIT students.</p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="products.html">Products</a> |
+      <a href="sell.html">Sell</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="cart.html">Cart</a>
+    </p>
+    <p>© 2026 PU Mart - Made for PUCIT students</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

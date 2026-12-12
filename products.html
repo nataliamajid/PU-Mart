@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PU Mart - Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadProductsPage()">
+
+  <!-- Navigation bar -->
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">PU<span>Mart</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="sell.html">Sell</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link">🛒 Cart (<span id="cartCount">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page heading -->
+  <section class="page-banner">
+    <h1>Browse Products</h1>
+    <p>Find affordable items from your fellow PUCIT students.</p>
+  </section>
+
+  <section class="container">
+
+    <!-- Search and filter -->
+    <div class="filter-bar">
+      <input type="text" id="searchInput" placeholder="Search products..." oninput="filterProducts()">
+
+      <select id="categoryFilter" onchange="filterProducts()">
+        <option value="All">All Categories</option>
+        <option value="Books">Books</option>
+        <option value="Notes">Notes & Past Papers</option>
+        <option value="Laptops">Laptops</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Power Banks">Power Banks</option>
+        <option value="Stationery">Lab & Stationery</option>
+      </select>
+    </div>
+
+    <p id="resultCount" class="result-count"></p>
+
+    <!-- Products are added here by JavaScript -->
+    <div class="product-grid" id="productBox"></div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p class="footer-logo">PU<span>Mart</span></p>
+    <p>The campus marketplace for PUCIT students.</p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="products.html">Products</a> |
+      <a href="sell.html">Sell</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="cart.html">Cart</a>
+    </p>
+    <p>© 2026 PU Mart - Made for PUCIT students</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

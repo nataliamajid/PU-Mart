@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PU Mart - Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="showCart()">
+
+  <!-- Navigation bar -->
+  <header>
+    <div class="navbar">
+      <a href="index.html" class="logo">PU<span>Mart</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="sell.html">Sell</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link active">🛒 Cart (<span id="cartCount">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page heading -->
+  <section class="page-banner">
+    <h1>Your Shopping Cart</h1>
+    <p>Check your items before you checkout.</p>
+  </section>
+
+  <section class="container">
+
+    <!-- Cart items are added here by JavaScript -->
+    <div id="cartBox"></div>
+
+    <div class="cart-summary">
+      <h2>Total: Rs. <span id="cartTotal">0</span></h2>
+      <a href="products.html" class="btn btn-blue">Continue Shopping</a>
+      <button class="btn btn-orange" onclick="checkout()">Proceed to Checkout</button>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p class="footer-logo">PU<span>Mart</span></p>
+    <p>The campus marketplace for PUCIT students.</p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="products.html">Products</a> |
+      <a href="sell.html">Sell</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a> |
+      <a href="cart.html">Cart</a>
+    </p>
+    <p>© 2026 PU Mart - Made for PUCIT students</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
